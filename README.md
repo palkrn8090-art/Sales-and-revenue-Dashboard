@@ -34,4 +34,4 @@ This project focuses on analyzing sales and revenue data using Microsoft Excel t
 - Data Visualization
 
 ## Author
-Sachin Yadav
+Karan Pal
